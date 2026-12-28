@@ -1,0 +1,28 @@
+RATOS DE CHANDON AWARDS — PUBLICAÇÃO
+
+1. Faça backup do app.py que está funcionando no desktop.
+2. Copie exportar_publico.py e app_publico.py para a pasta do painel atual.
+3. Se o app.py local é exatamente a versão v7, pode substituí-lo pelo app.py deste pacote.
+   Se você fez alterações locais, preserve o seu app.py e adicione estas duas linhas,
+   com 4 espaços de indentação, dentro do bloco "with tabs[4]:" (Auditoria):
+
+    from exportar_publico import public_export_button
+    public_export_button(r, ranks, travel)
+
+4. Execute o painel normalmente (streamlit run app.py), selecione Apuração,
+   confira JSON, casais, data de referência, opção Rato viajante e clique em
+   Atualizar votos do Supabase. Confira os resultados finais.
+5. Em Auditoria > Publicar resultado para o grupo, marque a confirmação
+   e opcionalmente as fotos/legendas autorizadas. Baixe gymrats_site_publico.zip.
+6. Extraia esse novo ZIP. Envie APENAS seu conteúdo a um repositório GitHub
+   dedicado. Não envie a pasta do painel original ou seus secrets.
+7. Em https://share.streamlit.io/ crie o app usando esse repositório, branch main,
+   arquivo app_publico.py. Configure um endereço disponível e faça Deploy.
+8. Confirme a visibilidade pública, abra o link em janela anônima e compartilhe.
+   A publicação é um snapshot fixo; para atualizar, gere e envie o novo ZIP.
+
+O site inclui as estatísticas já calculadas, os rankings esportivos agregados e
+os vencedores das fotos. Os votos individuais, coordenadas, fotos de check-ins,
+URLs de perfil, JSON original e credenciais não são enviados. As fotos vencedoras
+são opcionais e convertidas para JPEG sem metadados EXIF. O painel privado permanece
+separado. Um link público pode ser encaminhado; publique só o que o grupo autoriza.

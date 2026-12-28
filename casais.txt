@@ -1,0 +1,9 @@
+# Um casal por linha: Nome 1;Nome 2
+# Exemplo (remova o # para ativar):
+Felipe Muniz;Paula 🌷
+Leonardo Fachada;Rebecca Leão
+Victor Hugo Novais;Rachel
+Clara Marinho;Rafael Campos
+Felipe F;Mariana
+Letícia Rebelo;Bernardo Velloso
+
