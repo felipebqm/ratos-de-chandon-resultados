@@ -1,0 +1,1297 @@
+{
+  "start": "2026-04-06",
+  "end": "2026-12-24",
+  "participants": 20,
+  "checkins": 1657,
+  "stats": [
+    {
+      "title": "🐀 A invasão dos ratos",
+      "value": "1.657 check-ins",
+      "curiosity": "Uma média de 6,3 check-ins por dia de competição. O grupo não teve sossego!",
+      "note": "263 dias corridos no período de apuração."
+    },
+    {
+      "title": "📅 O mês em que ninguém segurou os ratos",
+      "value": "maio de 2026",
+      "curiosity": "321 check-ins: 19,4% de todos os registros!",
+      "note": "Mês com mais check-ins; meses parciais entram na comparação."
+    },
+    {
+      "title": "⏱️ Quanto tempo na academia?",
+      "value": "625,1 horas",
+      "curiosity": "Daria para passar 26,0 dias inteiros treinando, sem dormir!",
+      "note": "713 de 1657 check-ins com valor positivo registrado. Comparação ilustrativa."
+    },
+    {
+      "title": "🔥 A fornalha dos ratos",
+      "value": "160.475 kcal",
+      "curiosity": "Com essa energia, um carro econômico rodaria aproximadamente 309 km — o equivalente a 20,6 litros de gasolina.",
+      "note": "405 de 1657 check-ins com valor positivo registrado. Comparação ilustrativa. Hipóteses: gasolina de 7.800 kcal/L e consumo de 15 km/L."
+    },
+    {
+      "title": "🌍 Até onde os ratos chegaram?",
+      "value": "1.447,3 km",
+      "curiosity": "Daria para fazer 3,37 viagens de ida do Rio a São Paulo pela Dutra!",
+      "note": "133 de 1657 check-ins com distância. Referência rodoviária aproximada: 430 km por trecho."
+    },
+    {
+      "title": "🚀 O dia mais insano",
+      "value": "15 check-ins",
+      "curiosity": "Recorde atingido em: 23/04/2026, 13/05/2026, 15/05/2026. Isso representa 2,4 vezes a média diária!",
+      "note": "Todos os dias empatados no recorde são exibidos."
+    },
+    {
+      "title": "🗓️ Dia favorito dos ratos",
+      "value": "segunda-feira",
+      "curiosity": "273 check-ins nesse dia da semana. Descanso? Só no papel!",
+      "note": "Contagem total por dia da semana."
+    },
+    {
+      "title": "🌅 Madrugadores vs. noturnos",
+      "value": "194 × 172",
+      "curiosity": "22,1% dos check-ins começaram antes das 7h ou depois das 19h. O despertador e a lua que lutem!",
+      "note": "Horário local de início; usa o horário do check-in quando o início não está disponível."
+    },
+    {
+      "title": "🎯 O esporte oficial da rataria",
+      "value": "Musculação",
+      "curiosity": "384 registros da modalidade mais popular, entre 31 modalidades diferentes!",
+      "note": "Somente atividades identificadas no JSON; exclui other."
+    },
+    {
+      "title": "🤝 Nenhum rato fica para trás",
+      "value": "256 dias com treino",
+      "curiosity": "Em 97,3% dos dias da competição, pelo menos um rato apareceu para representar o grupo.",
+      "note": "Dias distintos com pelo menos um check-in."
+    },
+    {
+      "title": "😴 O feriado da rataria",
+      "value": "7 dias sem check-in",
+      "curiosity": "Até os ratos precisam descansar! Não houve check-ins em: 26/04/2026, 05/07/2026, 23/08/2026, 11/10/2026, 25/10/2026, 22/11/2026, 05/12/2026.",
+      "note": "Dias corridos sem registros dentro do período de apuração, inclusive as extremidades. Não comprova ausência de exercício."
+    }
+  ],
+  "categories": {
+    "Vencedor do ano": [
+      {
+        "name": "Rafael Campos",
+        "rank": 1,
+        "value": 208.0,
+        "unit": "dias",
+        "awarded": true
+      },
+      {
+        "name": "Victor Hugo Novais",
+        "rank": 2,
+        "value": 167.0,
+        "unit": "dias",
+        "awarded": true
+      },
+      {
+        "name": "Pedro Bacelar",
+        "rank": 3,
+        "value": 165.0,
+        "unit": "dias",
+        "awarded": true
+      },
+      {
+        "name": "Izabella Gatto",
+        "rank": 4,
+        "value": 128.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Mariana",
+        "rank": 5,
+        "value": 120.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Marina",
+        "rank": 6,
+        "value": 115.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Rachel",
+        "rank": 6,
+        "value": 115.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Felipe F",
+        "rank": 8,
+        "value": 100.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Paula 🌷",
+        "rank": 9,
+        "value": 88.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Bernardo Velloso",
+        "rank": 10,
+        "value": 82.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Clara Marinho",
+        "rank": 11,
+        "value": 81.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Felipe Muniz",
+        "rank": 12,
+        "value": 76.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Letícia Rebelo",
+        "rank": 13,
+        "value": 65.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Adriana Delorme",
+        "rank": 14,
+        "value": 56.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Luiza",
+        "rank": 15,
+        "value": 24.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Gabriela",
+        "rank": 16,
+        "value": 23.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Rebecca Leão",
+        "rank": 17,
+        "value": 10.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Leonardo Fachada",
+        "rank": 18,
+        "value": 2.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Erich Weig",
+        "rank": 19,
+        "value": 0.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Pedro Puppin",
+        "rank": 19,
+        "value": 0.0,
+        "unit": "dias",
+        "awarded": false
+      }
+    ],
+    "Ganhadores por casal": [
+      {
+        "name": "Clara Marinho & Rafael Campos",
+        "rank": 1,
+        "value": 289.0,
+        "unit": "pontos",
+        "awarded": true
+      },
+      {
+        "name": "Victor Hugo Novais & Rachel",
+        "rank": 2,
+        "value": 282.0,
+        "unit": "pontos",
+        "awarded": false
+      },
+      {
+        "name": "Felipe F & Mariana",
+        "rank": 3,
+        "value": 220.0,
+        "unit": "pontos",
+        "awarded": false
+      },
+      {
+        "name": "Felipe Muniz & Paula 🌷",
+        "rank": 4,
+        "value": 164.0,
+        "unit": "pontos",
+        "awarded": false
+      },
+      {
+        "name": "Letícia Rebelo & Bernardo Velloso",
+        "rank": 5,
+        "value": 147.0,
+        "unit": "pontos",
+        "awarded": false
+      },
+      {
+        "name": "Leonardo Fachada & Rebecca Leão",
+        "rank": 6,
+        "value": 12.0,
+        "unit": "pontos",
+        "awarded": false
+      }
+    ],
+    "Vencedor de mais meses": [
+      {
+        "name": "Rafael Campos",
+        "rank": 1,
+        "value": 6.0,
+        "unit": "meses",
+        "awarded": true
+      },
+      {
+        "name": "Pedro Bacelar",
+        "rank": 2,
+        "value": 2.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Izabella Gatto",
+        "rank": 3,
+        "value": 1.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Mariana",
+        "rank": 3,
+        "value": 1.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Victor Hugo Novais",
+        "rank": 3,
+        "value": 1.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Adriana Delorme",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Bernardo Velloso",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Clara Marinho",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Erich Weig",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Felipe F",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Felipe Muniz",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Gabriela",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Leonardo Fachada",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Letícia Rebelo",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Luiza",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Marina",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Paula 🌷",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Pedro Puppin",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Rachel",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      },
+      {
+        "name": "Rebecca Leão",
+        "rank": 6,
+        "value": 0.0,
+        "unit": "meses",
+        "awarded": false
+      }
+    ],
+    "Vencedor de mais semanas": [
+      {
+        "name": "Rafael Campos",
+        "rank": 1,
+        "value": 27.0,
+        "unit": "semanas",
+        "awarded": true
+      },
+      {
+        "name": "Pedro Bacelar",
+        "rank": 2,
+        "value": 15.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Izabella Gatto",
+        "rank": 3,
+        "value": 10.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Victor Hugo Novais",
+        "rank": 3,
+        "value": 10.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Rachel",
+        "rank": 5,
+        "value": 8.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Mariana",
+        "rank": 6,
+        "value": 5.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Bernardo Velloso",
+        "rank": 7,
+        "value": 3.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Felipe Muniz",
+        "rank": 7,
+        "value": 3.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Marina",
+        "rank": 7,
+        "value": 3.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Paula 🌷",
+        "rank": 10,
+        "value": 2.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Letícia Rebelo",
+        "rank": 11,
+        "value": 1.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Adriana Delorme",
+        "rank": 12,
+        "value": 0.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Clara Marinho",
+        "rank": 12,
+        "value": 0.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Erich Weig",
+        "rank": 12,
+        "value": 0.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Felipe F",
+        "rank": 12,
+        "value": 0.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Gabriela",
+        "rank": 12,
+        "value": 0.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Leonardo Fachada",
+        "rank": 12,
+        "value": 0.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Luiza",
+        "rank": 12,
+        "value": 0.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Pedro Puppin",
+        "rank": 12,
+        "value": 0.0,
+        "unit": "semanas",
+        "awarded": false
+      },
+      {
+        "name": "Rebecca Leão",
+        "rank": 12,
+        "value": 0.0,
+        "unit": "semanas",
+        "awarded": false
+      }
+    ],
+    "Comeback of the Year": [
+      {
+        "name": "Mariana",
+        "rank": 1,
+        "value": 13.571428571428571,
+        "unit": "score",
+        "awarded": true
+      },
+      {
+        "name": "Marina",
+        "rank": 2,
+        "value": 12.535714285714286,
+        "unit": "score",
+        "awarded": false
+      },
+      {
+        "name": "Felipe Muniz",
+        "rank": 3,
+        "value": 10.0,
+        "unit": "score",
+        "awarded": false
+      }
+    ],
+    "Rei da corrida": [
+      {
+        "name": "Adriana Delorme",
+        "rank": 1,
+        "value": 552.407328,
+        "unit": "km",
+        "awarded": true
+      },
+      {
+        "name": "Felipe Muniz",
+        "rank": 2,
+        "value": 221.57448192,
+        "unit": "km",
+        "awarded": false
+      },
+      {
+        "name": "Felipe F",
+        "rank": 3,
+        "value": 28.501482240000005,
+        "unit": "km",
+        "awarded": false
+      },
+      {
+        "name": "Pedro Bacelar",
+        "rank": 4,
+        "value": 27.358848000000002,
+        "unit": "km",
+        "awarded": false
+      },
+      {
+        "name": "Bernardo Velloso",
+        "rank": 5,
+        "value": 15.48188928,
+        "unit": "km",
+        "awarded": false
+      },
+      {
+        "name": "Letícia Rebelo",
+        "rank": 6,
+        "value": 15.337048320000001,
+        "unit": "km",
+        "awarded": false
+      },
+      {
+        "name": "Leonardo Fachada",
+        "rank": 7,
+        "value": 8.04672,
+        "unit": "km",
+        "awarded": false
+      }
+    ],
+    "Rato quilométrico": [
+      {
+        "name": "Felipe Muniz",
+        "rank": 1,
+        "value": 695.04348672,
+        "unit": "km",
+        "awarded": true
+      },
+      {
+        "name": "Adriana Delorme",
+        "rank": 2,
+        "value": 567.3742272000001,
+        "unit": "km",
+        "awarded": false
+      },
+      {
+        "name": "Felipe F",
+        "rank": 3,
+        "value": 86.66317440000002,
+        "unit": "km",
+        "awarded": false
+      },
+      {
+        "name": "Pedro Bacelar",
+        "rank": 4,
+        "value": 41.038272000000006,
+        "unit": "km",
+        "awarded": false
+      },
+      {
+        "name": "Bernardo Velloso",
+        "rank": 5,
+        "value": 33.78013056,
+        "unit": "km",
+        "awarded": false
+      },
+      {
+        "name": "Letícia Rebelo",
+        "rank": 6,
+        "value": 15.337048320000001,
+        "unit": "km",
+        "awarded": false
+      },
+      {
+        "name": "Leonardo Fachada",
+        "rank": 7,
+        "value": 8.04672,
+        "unit": "km",
+        "awarded": false
+      }
+    ],
+    "Rato polivalente": [
+      {
+        "name": "Paula 🌷",
+        "rank": 1,
+        "value": 13.0,
+        "unit": "modalidades",
+        "awarded": true
+      },
+      {
+        "name": "Felipe F",
+        "rank": 2,
+        "value": 11.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Felipe Muniz",
+        "rank": 3,
+        "value": 8.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Mariana",
+        "rank": 3,
+        "value": 8.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Adriana Delorme",
+        "rank": 5,
+        "value": 7.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Pedro Bacelar",
+        "rank": 5,
+        "value": 7.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Rafael Campos",
+        "rank": 5,
+        "value": 7.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Clara Marinho",
+        "rank": 8,
+        "value": 4.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Bernardo Velloso",
+        "rank": 9,
+        "value": 3.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Letícia Rebelo",
+        "rank": 9,
+        "value": 3.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Rebecca Leão",
+        "rank": 9,
+        "value": 3.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Marina",
+        "rank": 12,
+        "value": 2.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Izabella Gatto",
+        "rank": 13,
+        "value": 1.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Leonardo Fachada",
+        "rank": 13,
+        "value": 1.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Rachel",
+        "rank": 13,
+        "value": 1.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Erich Weig",
+        "rank": 16,
+        "value": 0.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Gabriela",
+        "rank": 16,
+        "value": 0.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Luiza",
+        "rank": 16,
+        "value": 0.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Pedro Puppin",
+        "rank": 16,
+        "value": 0.0,
+        "unit": "modalidades",
+        "awarded": false
+      },
+      {
+        "name": "Victor Hugo Novais",
+        "rank": 16,
+        "value": 0.0,
+        "unit": "modalidades",
+        "awarded": false
+      }
+    ],
+    "Rato noturno": [
+      {
+        "name": "Clara Marinho",
+        "rank": 1,
+        "value": 22.0,
+        "unit": "check-ins",
+        "awarded": true
+      },
+      {
+        "name": "Adriana Delorme",
+        "rank": 2,
+        "value": 20.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Felipe F",
+        "rank": 2,
+        "value": 20.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Mariana",
+        "rank": 2,
+        "value": 20.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Pedro Bacelar",
+        "rank": 5,
+        "value": 18.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Izabella Gatto",
+        "rank": 6,
+        "value": 16.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Paula 🌷",
+        "rank": 7,
+        "value": 15.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Felipe Muniz",
+        "rank": 8,
+        "value": 12.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Victor Hugo Novais",
+        "rank": 9,
+        "value": 9.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Rafael Campos",
+        "rank": 10,
+        "value": 7.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Luiza",
+        "rank": 11,
+        "value": 3.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Rebecca Leão",
+        "rank": 11,
+        "value": 3.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Bernardo Velloso",
+        "rank": 13,
+        "value": 2.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Gabriela",
+        "rank": 13,
+        "value": 2.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Rachel",
+        "rank": 13,
+        "value": 2.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Marina",
+        "rank": 16,
+        "value": 1.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Erich Weig",
+        "rank": 17,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Leonardo Fachada",
+        "rank": 17,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Letícia Rebelo",
+        "rank": 17,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Pedro Puppin",
+        "rank": 17,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      }
+    ],
+    "Rato madrugador": [
+      {
+        "name": "Victor Hugo Novais",
+        "rank": 1,
+        "value": 81.0,
+        "unit": "check-ins",
+        "awarded": true
+      },
+      {
+        "name": "Rachel",
+        "rank": 2,
+        "value": 60.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Marina",
+        "rank": 3,
+        "value": 15.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Felipe Muniz",
+        "rank": 4,
+        "value": 10.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Rafael Campos",
+        "rank": 4,
+        "value": 10.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Izabella Gatto",
+        "rank": 6,
+        "value": 7.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Adriana Delorme",
+        "rank": 7,
+        "value": 4.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Paula 🌷",
+        "rank": 7,
+        "value": 4.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Felipe F",
+        "rank": 9,
+        "value": 2.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Rebecca Leão",
+        "rank": 10,
+        "value": 1.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Bernardo Velloso",
+        "rank": 11,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Clara Marinho",
+        "rank": 11,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Erich Weig",
+        "rank": 11,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Gabriela",
+        "rank": 11,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Leonardo Fachada",
+        "rank": 11,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Letícia Rebelo",
+        "rank": 11,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Luiza",
+        "rank": 11,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Mariana",
+        "rank": 11,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Pedro Bacelar",
+        "rank": 11,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      },
+      {
+        "name": "Pedro Puppin",
+        "rank": 11,
+        "value": 0.0,
+        "unit": "check-ins",
+        "awarded": false
+      }
+    ],
+    "Maior sequência": [
+      {
+        "name": "Rafael Campos",
+        "rank": 1,
+        "value": 55.0,
+        "unit": "dias",
+        "awarded": true
+      },
+      {
+        "name": "Izabella Gatto",
+        "rank": 2,
+        "value": 26.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Pedro Bacelar",
+        "rank": 2,
+        "value": 26.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Rachel",
+        "rank": 4,
+        "value": 20.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Victor Hugo Novais",
+        "rank": 4,
+        "value": 20.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Bernardo Velloso",
+        "rank": 6,
+        "value": 13.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Mariana",
+        "rank": 7,
+        "value": 11.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Letícia Rebelo",
+        "rank": 8,
+        "value": 10.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Felipe F",
+        "rank": 9,
+        "value": 7.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Clara Marinho",
+        "rank": 10,
+        "value": 5.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Felipe Muniz",
+        "rank": 10,
+        "value": 5.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Marina",
+        "rank": 10,
+        "value": 5.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Paula 🌷",
+        "rank": 10,
+        "value": 5.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Adriana Delorme",
+        "rank": 14,
+        "value": 3.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Gabriela",
+        "rank": 14,
+        "value": 3.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Luiza",
+        "rank": 14,
+        "value": 3.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Rebecca Leão",
+        "rank": 14,
+        "value": 3.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Leonardo Fachada",
+        "rank": 18,
+        "value": 1.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Erich Weig",
+        "rank": 19,
+        "value": 0.0,
+        "unit": "dias",
+        "awarded": false
+      },
+      {
+        "name": "Pedro Puppin",
+        "rank": 19,
+        "value": 0.0,
+        "unit": "dias",
+        "awarded": false
+      }
+    ],
+    "Prêmio National Geographic": [
+      {
+        "name": "Felipe Muniz",
+        "rank": 1,
+        "value": 3.0,
+        "unit": "votos",
+        "awarded": true,
+        "percent": 50.0,
+        "caption": "Circuito cinco lagos ",
+        "image": "fotos/11_0.jpg"
+      }
+    ],
+    "Prêmio Casal que Sua Unido": [
+      {
+        "name": "Felipe Muniz",
+        "rank": 1,
+        "value": 4.0,
+        "unit": "votos",
+        "awarded": true,
+        "percent": 66.66666666666667,
+        "caption": "Corrida até o pastel da feira",
+        "image": "fotos/12_0.jpg"
+      }
+    ],
+    "Prêmio Machado de Assis Fitness": [
+      {
+        "name": "Adriana Delorme",
+        "rank": 1,
+        "value": 5.0,
+        "unit": "votos",
+        "awarded": true,
+        "percent": 83.33333333333333,
+        "caption": "Faço coisas terríveis pelo networking",
+        "image": "fotos/13_0.jpg"
+      }
+    ],
+    "Prêmio Vergonha Alheia": [
+      {
+        "name": "Rafael Campos",
+        "rank": 1,
+        "value": 4.0,
+        "unit": "votos",
+        "awarded": true,
+        "percent": 66.66666666666667,
+        "caption": "Voltando ainda com a cabeça na pista",
+        "image": "fotos/14_0.jpg"
+      },
+      {
+        "name": "Felipe F",
+        "rank": 1,
+        "value": 4.0,
+        "unit": "votos",
+        "awarded": true,
+        "percent": 66.66666666666667,
+        "caption": "Musculação Tradicional braços e abs",
+        "image": "fotos/14_1.jpg"
+      }
+    ]
+  }
+}
